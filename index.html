@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SVAR 2026 | Shri Vishwakarma Arvachin Rasotsav</title>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              viren: {
+                // ROYAL & SERENE THEME (User's Custom Palette)
+                
+                // 1. BRAND IDENTITY (Navy & Teal)
+                950: '#20324C', // Dark Navy (Headings, Footer)
+                900: '#234B55', // Deep Teal (Secondary Text, Icons)
+                800: '#2D5B6F', // Lighter Teal (Sub-text) - Mixed color
+
+                // 2. ACCENT/ACTION (Maroon Red)
+                red: '#731515',      // Deep Maroon (Buttons)
+                redlight: '#8E2121', // Lighter Maroon (Hover)
+                redbg: '#FDF2F2',    // Very Light Red (Card Highlights)
+
+                // 3. STRUCTURE & BACKGROUNDS
+                200: '#A4CDDF', // Sky Blue (Borders, Dividers - Unique Look)
+                100: '#FFFFFF', // Pure White (Cards)
+                50: '#FFFFFF',  // White (Main Background - Updated)
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+            },
+            animation: {
+              'float': 'float 6s ease-in-out infinite',
+              'liquid-up': 'liquidUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards',
+              'shutter': 'shutter 0.4s ease-out forwards',
+              'fade-in': 'fadeIn 0.5s ease-out forwards',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-10px)' },
+              },
+              liquidUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        background-color: #FFFFFF; /* Main Background (White) */
+        color: #20324C; /* Main Text (Dark Navy) */
+      }
+      
+      /* Primary Button: MAROON RED */
+      .btn-viren-filled {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.75rem 2rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        font-size: 0.875rem;
+        background: #731515; /* Deep Maroon */
+        color: #FFFFFF;
+        border: 1px solid #731515;
+        overflow: hidden;
+        border-radius: 4px;
+        z-index: 1;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+      
+      .btn-viren-filled::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0%;
+        height: 100%;
+        background: #8E2121; /* Lighter Maroon Hover */
+        transition: width 0.3s ease-out;
+        z-index: -1;
+      }
+
+      .btn-viren-filled:hover::before {
+        width: 100%;
+      }
+
+      .btn-viren-filled:hover {
+        box-shadow: 0 10px 15px -3px rgba(115, 21, 21, 0.3);
+      }
+
+      /* Secondary Button: NAVY OUTLINE */
+      .btn-viren {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.75rem 2rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        font-size: 0.875rem;
+        color: #20324C; /* Dark Navy */
+        background: transparent;
+        border: 1px solid #20324C;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        border-radius: 4px;
+        z-index: 1;
+        cursor: pointer;
+      }
+
+      .btn-viren::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0%;
+        height: 100%;
+        background: #20324C; /* Dark Navy Hover */
+        transition: width 0.3s ease-out;
+        z-index: -1;
+      }
+
+      .btn-viren:hover::before {
+        width: 100%;
+      }
+
+      .btn-viren:hover {
+        color: #FFFFFF;
+        box-shadow: 0 4px 6px -1px rgba(32, 50, 76, 0.2);
+      }
+
+      /* Logo Animation - Medium Speed (3.5s) */
+      .path-animate {
+        stroke-dasharray: 1000;
+        stroke-dashoffset: 1000;
+        animation: dash 3.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+      }
+      @keyframes dash {
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@18.3.1/",
+    "react/": "https://esm.sh/react@18.3.1/",
+    "react": "https://esm.sh/react@18.3.1",
+    "react-router-dom": "https://esm.sh/react-router-dom@6.28.0?deps=react@18.3.1,react-dom@18.3.1",
+    "lucide-react": "https://esm.sh/lucide-react@0.460.0?deps=react@18.3.1",
+    "framer-motion": "https://esm.sh/framer-motion@11.11.17?deps=react@18.3.1,react-dom@18.3.1",
+    "react-webcam": "https://esm.sh/react-webcam@7.2.0?deps=react@18.3.1,react-dom@18.3.1",
+    "qrcode.react": "https://esm.sh/qrcode.react@3.1.0?deps=react@18.3.1",
+    "jspdf": "https://esm.sh/jspdf@2.5.1",
+    "html2canvas": "https://esm.sh/html2canvas@1.4.1",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+    "jsqr": "https://esm.sh/jsqr@1.4.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
